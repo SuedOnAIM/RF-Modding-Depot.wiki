@@ -8,7 +8,8 @@ Game objects can be nested and animated to make "cutscenes" or "events."
 
 Every object must be disabled before exporting your map.
 
-Requires 3 Targets  
+Requires 3 Targets
+  
 blueCapObject  
 Assign your game object that activates on Eagle ownership here.
 
