@@ -12,3 +12,9 @@ Export your skinned mesh renderer with these FBX settings.
 
 ![image](https://user-images.githubusercontent.com/8041921/214979599-44afcc1e-7e45-42ab-b869-f8e7d7b14da4.png)
 Does not require any targets.
+
+Skins can be changed to match specific teams by editing the script.
+![image](https://user-images.githubusercontent.com/8041921/214979969-da5ce40d-c932-4cbd-a5e6-bb8165a5761f.png)
+Team.Blue = Eagle Team's skin
+Team.Red = Raven Team's skin
+Player.actor.team = Player team's skin
