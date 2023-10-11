@@ -5,7 +5,7 @@ Heals the player when the weapon fires
 
 # Set Up
 ![image](https://github.com/SuedOnAIM/RF_Mapmaking-related-scripts/assets/8041921/112fe1d2-be81-4ebd-85c3-7735b24a4e3f)  
-Add a "Scripted Behaviour" and "Data Container" component to your game object with the "Weapon" component  
+Add a "Data Container" component to your game object with the "Weapon" component  
 Add two floats to the Data Container  
 
 
