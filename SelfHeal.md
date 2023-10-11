@@ -9,6 +9,6 @@ Add a "Scripted Behaviour" and "Data Container" component to your game object wi
 Add two floats to the Data Container  
 
 
-"healAmount" - Determines how much HP is restored
+"healAmount" - Determines how much HP is restored  
 "healTimer" - Delays the healing effect until the timer reaches zero   
 (set Value to zero to make healing instant)
